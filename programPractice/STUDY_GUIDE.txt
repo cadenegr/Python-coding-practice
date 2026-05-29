@@ -1,0 +1,126 @@
+CRESTA INTERNSHIP - PYTHON CODING PRACTICE
+==========================================
+
+14 Problems organized by difficulty and pattern type.
+
+EASY PROBLEMS (5 problems)
+==========================
+
+1. 01_ContainsDuplicate.py
+   - Pattern: Set/Hash Map
+   - Concept: Track unique elements
+   - Time: O(n) | Space: O(n)
+
+2. 02_TwoSum.py
+   - Pattern: Hash Map
+   - Concept: Complement lookup
+   - Time: O(n) | Space: O(n)
+
+3. 03_ValidAnagram.py
+   - Pattern: Sorting / Character counting
+   - Concept: Two approaches - sorted() and hash map
+   - Time: O(n log n) | Space: O(1) for sorted
+
+4. 04_ValidParentheses.py
+   - Pattern: Stack
+   - Concept: Matching pairs with LIFO
+   - Time: O(n) | Space: O(n)
+
+5. 05_FirstUniqueCharacter.py
+   - Pattern: Hash Map + Linear scan
+   - Concept: Count, then find first with count=1
+   - Time: O(n) | Space: O(1) for ASCII
+
+
+MEDIUM PROBLEMS (9 problems)
+=============================
+
+6. 06_LongestSubstringWithoutRepeatingChars.py
+   - Pattern: Sliding Window + Hash Map
+   - Concept: Dynamic window with duplicate tracking
+   - Time: O(n) | Space: O(min(m,n))
+
+7. 07_ProductOfArrayExceptSelf.py
+   - Pattern: Prefix/Postfix
+   - Concept: Two passes - left and right products
+   - Time: O(n) | Space: O(1) not counting output
+
+8. 08_ValidPalindrome.py
+   - Pattern: Two Pointers
+   - Concept: Compare from start and end, skip non-alphanumeric
+   - Time: O(n) | Space: O(1)
+
+9. 09_BestTimeToBuyAndSellStock.py
+   - Pattern: Tracking Minimum + Optimization
+   - Concept: Track min price, calculate max profit
+   - Time: O(n) | Space: O(1)
+
+10. 10_GroupAnagrams.py
+    - Pattern: Hash Map with Sorting
+    - Concept: Use sorted string as key
+    - Time: O(n*k log k) | Space: O(n*k)
+
+11. 11_MajorityElement.py
+    - Pattern: Hash Map / Counting
+    - Concept: Find element with count > n/2
+    - Time: O(n) | Space: O(n)
+
+12. 12_RemoveDuplicatesFromSortedArray.py
+    - Pattern: Two Pointers
+    - Concept: Write pointer for unique elements
+    - Time: O(n) | Space: O(1) in-place
+
+13. 13_MergeIntervals.py
+    - Pattern: Sorting + Single Pass
+    - Concept: Sort, then track and merge overlapping
+    - Time: O(n log n) | Space: O(1) not counting output
+
+14. 14_ThreeSum.py
+    - Pattern: Sorting + Two Pointers + Duplicates
+    - Concept: Fix one, use two pointers for other two
+    - Time: O(n²) | Space: O(1) not counting output
+
+
+PATTERNS COVERED
+================
+
+✅ Hash Maps / Dictionaries
+✅ Sets
+✅ Two Pointers
+✅ Sliding Window
+✅ Stack
+✅ Sorting
+✅ Prefix/Postfix
+✅ Tracking Min/Max
+✅ Duplicate Handling
+
+
+HOW TO USE THIS
+===============
+
+1. Start with problems 1-5 (Easy) - should be quick
+2. Move to problems 6-14 (Medium) - requires more thinking
+3. For each problem:
+   - Read the file
+   - Review the test cases
+   - Re-implement WITHOUT looking at your solution
+   - Run tests: `python <filename>`
+   - All should pass ✅
+
+4. Focus areas if stuck:
+   - Two pointers: problems 8, 12, 14
+   - Hash maps: problems 2, 10, 11
+   - Sliding window: problem 6
+   - Sorting tricks: problems 13, 14
+
+ASSESSMENT TIPS
+===============
+
+- Most likely: 1-2 Easy + 1 Medium problem
+- 45-90 minutes total
+- Read requirements carefully
+- Start with easy approach, optimize if needed
+- Test with given examples
+- Handle edge cases (empty, single element, duplicates)
+
+You got this! 💪
